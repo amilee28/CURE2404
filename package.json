@@ -1,0 +1,10 @@
+{
+  "name": "paper-everything",
+  "version": "1.1.0",
+  "private": true,
+  "description": "萬物皆紙紮 · 五份委託 — an interactive game about Hong Kong paper-offering craftsmanship.",
+  "scripts": {
+    "start": "node server.cjs"
+  },
+  "license": "SEE LICENSE IN assets/license.txt"
+}
